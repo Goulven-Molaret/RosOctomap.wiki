@@ -14,3 +14,7 @@ irst you can get some basic idea by reading http://www2.informatik.uni-freiburg.
     Start using octomap in your project!
 
 If you encounter some problems, check ROS Answers: Open Source Q&A Forum for help.
+
+
+
+http://ros-developer.com/tag/octree/
